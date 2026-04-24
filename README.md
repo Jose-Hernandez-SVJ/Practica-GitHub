@@ -9,6 +9,6 @@ Este proyecto es una práctica para aprender a usar GitHub.
 - CSS
 - JavaScript
 ## Autor
-Manuel Zazueta 
+José Antonio Hernández Pérez.
 
-Aquí estás usando Markdown (títulos, listas, etc.) 
+Aquí estoy usando Markdown (títulos, listas, etc.) 
